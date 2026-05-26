@@ -1,0 +1,3 @@
+Algoritmo,Exito,Nodos expandidos,Costo total,Tiempo ms,Longitud del camino
+UCS,Si,9035,204.0,22.189,199
+A* con HRU,Si,3132,204.0,17.349,199
